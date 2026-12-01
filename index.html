@@ -12,6 +12,37 @@
 <meta property="og:description" content="Vos clients vous trouvent. Ils commandent sur WhatsApp. Devis rapide.">
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23f5b301'/%3E%3Ctext x='16' y='22' font-size='15' font-weight='700' text-anchor='middle' font-family='Georgia,serif' fill='%230d3a20'%3EFB%3C/text%3E%3C/svg%3E">
 <link rel="stylesheet" href="css/style.css">
+<style id="ajouts">
+img{max-width:100%;height:auto}
+body{overflow-x:clip}
+.bandeau{padding-top:32px}
+.bandeau-grid{display:flex;align-items:center;gap:12px;overflow-x:auto;padding-bottom:6px;scroll-snap-type:x mandatory;scroll-padding:0 20px;overscroll-behavior-x:contain;scrollbar-width:none}
+.bandeau-grid::-webkit-scrollbar{display:none}
+.bandeau-grid a{display:block;flex:0 0 86%;min-width:0;overflow:hidden;border:1px solid var(--bord);border-radius:14px;background:#fff;scroll-snap-align:start}
+.bandeau-grid img{display:block;width:100%;height:auto}
+.logiciel{display:grid;gap:20px;padding:26px;border-radius:18px;background:var(--profond);color:#fff}
+.logiciel h3{font-family:var(--serif);font-size:1.7rem;color:var(--or)}
+.logiciel p{color:#d6e5db}
+.logiciel :focus-visible{outline-color:#fff}
+.puces{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;list-style:none}
+.puces li{padding:4px 12px;border:1px solid var(--or);border-radius:999px;font-size:.85rem}
+.puces-clair li{border-color:var(--vert);color:var(--vert)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.btn-clair{padding:13px 26px;border:2px solid #fff;background:transparent;color:#fff}
+.profil{display:grid;gap:26px}
+.profil h3{font-family:var(--serif);font-size:1.7rem}
+.statut{margin:4px 0 16px;color:var(--gris)}
+.domaines{margin:6px 0 0 18px}
+.projets{margin-top:6px;list-style:none}
+.projets li{padding:10px 0;border-top:1px solid var(--bord)}
+.projets a,.profil-cta a{font-weight:700;color:var(--vert)}
+.profil-cta{margin-top:16px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px}
+.mail .adr{font-weight:700;user-select:all}
+.mail a:not(.btn){color:var(--or);font-weight:700}
+footer a+a{margin-left:8px}
+@media (min-width:860px){.bandeau-grid{display:grid;grid-template-columns:1.35fr 1fr;align-items:center;overflow:visible}.bandeau-grid a{flex:none}.logiciel{grid-template-columns:1.5fr 1fr;align-items:center}.profil{grid-template-columns:1fr 1fr}}
+</style>
 </head>
 <body>
 <header class="top nuit"><div class="wrap bar">
@@ -54,6 +85,11 @@
     </svg>
   </div></div>
   <div class="pagne" aria-hidden="true"></div>
+
+  <section class="bandeau" aria-label="Affiche et logo Prince Ablostar"><div class="wrap bandeau-grid">
+    <a href="img/affiche.webp" target="_blank" rel="noopener"><img src="img/affiche.webp" width="960" height="1050" loading="lazy" alt="Affiche Prince Ablostar, écosystème digital : création de sites web et vente de logiciels de gestion"></a>
+    <a href="img/logo.webp" target="_blank" rel="noopener"><img src="img/logo.webp" width="640" height="640" loading="lazy" alt="Logo Prince Ablostar, écosystème digital"></a>
+  </div></section>
 
   <section class="sec" id="pourquoi"><div class="wrap">
     <h2>Pourquoi Faso Build</h2>
@@ -127,6 +163,46 @@
     </div>
   </div></section>
 
+  <section class="sec" id="sahelcaisse"><div class="wrap">
+    <h2>Nous créons aussi des logiciels</h2>
+    <p class="intro">Au-delà des sites web : un logiciel de gestion développé par YAMEOGO Ablassé.</p>
+    <div class="logiciel">
+      <div>
+        <h3>SahelCaisse</h3>
+        <p>SahelCaisse est un logiciel de gestion développé avec Python. Retrouvez mes projets sur GitHub.</p>
+        <ul class="puces"><li>Python</li><li>GitHub Actions</li></ul>
+      </div>
+      <div class="actions">
+        <a class="btn" href="https://github.com/AblasseYameogo76" target="_blank" rel="noopener">Voir sur GitHub</a>
+        <a class="btn btn-clair" data-wa="Bonjour Faso Build, je voudrais en savoir plus sur SahelCaisse." href="https://wa.me/22676604963" target="_blank" rel="noopener">En savoir plus sur WhatsApp</a>
+      </div>
+    </div>
+  </div></section>
+
+
+  <section class="sec" id="portfolio"><div class="wrap">
+    <h2>Portfolio</h2>
+    <div class="profil">
+      <div>
+        <h3>YAMEOGO Ablassé</h3>
+        <p class="statut">Étudiant en Master 1 Informatique, Université Joseph Ki-Zerbo</p>
+        <p><b>Domaines d’expertise</b></p>
+        <ul class="domaines"><li>Cybersécurité informatique</li><li>Développement de logiciels</li><li>Développement web et mobile</li></ul>
+        <ul class="puces puces-clair"><li>HTML</li><li>CSS</li><li>JavaScript</li><li>Python</li><li>SQL</li><li>GitHub</li><li>GitHub Actions</li><li>Android</li></ul>
+      </div>
+      <div>
+        <p><b>Projets</b></p>
+        <ul class="projets">
+          <li><a href="#sahelcaisse">SahelCaisse</a> : logiciel de gestion</li>
+          <li><a href="#demos">Le Baobab Doré</a> : site vitrine de restaurant (démo)</li>
+          <li><a href="#demos">Faso Marché</a> : boutique avec panier (démo)</li>
+          <li>Faso Build : ce site</li>
+        </ul>
+        <p class="profil-cta">Recruteur ou futur client ? <a href="mailto:ablasseyameogo212@gmail.com">Écrivez-moi</a> ou <a href="https://github.com/AblasseYameogo76" target="_blank" rel="noopener">consultez mon GitHub</a>.</p>
+      </div>
+    </div>
+  </div></section>
+
   <section class="sec" id="etapes"><div class="wrap">
     <h2>Comment ça marche</h2>
     <ol class="etapes">
@@ -152,6 +228,7 @@
     <div>
       <h2>Parlons de votre projet</h2>
       <p class="intro">Répondez à 3 questions : nous recevons votre message sur WhatsApp et revenons vers vous avec un devis. Vous préférez écrire directement ? <a data-wa="Bonjour Faso Build, j’ai une question." href="https://wa.me/22676604963" target="_blank" rel="noopener">WhatsApp +226 76 60 49 63</a> ou <a href="tel:+22676604963">appelez-nous</a>.</p>
+      <p class="mail"><a class="btn btn-clair" href="mailto:ablasseyameogo212@gmail.com?subject=Demande%20de%20devis%20Faso%20Build&amp;body=Bonjour%2C%0A%0AMon%20nom%20%3A%0AMon%20activit%C3%A9%20%3A%0AMon%20besoin%20%3A%0A">Écrire par e-mail</a><span class="adr">ablasseyameogo212@gmail.com</span><a href="https://mail.google.com/mail/?view=cm&amp;to=ablasseyameogo212@gmail.com&amp;su=Demande%20de%20devis%20Faso%20Build" target="_blank" rel="noopener">Ouvrir dans Gmail</a></p>
     </div>
     <form id="form" novalidate>
       <label for="f-nom">Votre nom</label>
@@ -165,7 +242,7 @@
   </div></section>
 </main>
 <div class="pagne" aria-hidden="true"></div>
-<footer class="nuit">© <span id="an">2026</span> Faso Build, Burkina Faso. <a data-wa="Bonjour Faso Build, j’ai une question." href="https://wa.me/22676604963" target="_blank" rel="noopener">+226 76 60 49 63</a></footer>
+<footer class="nuit">© <span id="an">2026</span> Faso Build, Burkina Faso. <a data-wa="Bonjour Faso Build, j’ai une question." href="https://wa.me/22676604963" target="_blank" rel="noopener">+226 76 60 49 63</a> <a href="mailto:ablasseyameogo212@gmail.com">ablasseyameogo212@gmail.com</a></footer>
 <a class="wa-float" data-wa="Bonjour Faso Build, j’ai une question." href="https://wa.me/22676604963" target="_blank" rel="noopener">💬 WhatsApp</a>
 <script src="js/main.js"></script>
 </body>

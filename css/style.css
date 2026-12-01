@@ -121,3 +121,31 @@ footer a{color:var(--or);font-weight:700}
 .etapes{grid-template-columns:repeat(4,1fr)}
 .contact-grid{align-items:center}
 }
+
+/* ajouts : bandeau, logiciel, portfolio, e-mail */
+.bandeau{padding-top:40px}
+.bandeau-grid{display:grid;gap:16px;align-items:center}
+.bandeau a{display:block;overflow:hidden;border:1px solid var(--bord);border-radius:14px;background:#fff}
+.bandeau img{display:block;width:100%;height:auto}
+.logiciel{display:grid;gap:20px;padding:26px;border-radius:18px;background:var(--profond);color:#fff}
+.logiciel h3{font-family:var(--serif);font-size:1.7rem;color:var(--or)}
+.logiciel p{color:#d6e5db}
+.logiciel :focus-visible{outline-color:#fff}
+.puces{display:flex;flex-wrap:wrap;gap:8px;margin:14px 0 0;list-style:none}
+.puces li{padding:4px 12px;border:1px solid var(--or);border-radius:999px;font-size:.85rem}
+.puces-clair li{border-color:var(--vert);color:var(--vert)}
+.actions{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px}
+.btn-clair{padding:13px 26px;border:2px solid #fff;background:transparent;color:#fff}
+.profil{display:grid;gap:26px}
+.profil h3{font-family:var(--serif);font-size:1.7rem}
+.statut{margin:4px 0 16px;color:var(--gris)}
+.domaines{margin:6px 0 0 18px}
+.projets{margin-top:6px;list-style:none}
+.projets li{padding:10px 0;border-top:1px solid var(--bord)}
+.projets a,.profil-cta a{font-weight:700;color:var(--vert)}
+.profil-cta{margin-top:16px}
+.mail{display:flex;flex-wrap:wrap;align-items:center;gap:10px 16px;margin-top:20px}
+.mail .adr{font-weight:700;user-select:all}
+.mail a:not(.btn){color:var(--or);font-weight:700}
+footer a+a{margin-left:8px}
+@media (min-width:860px){.bandeau-grid{grid-template-columns:1.35fr 1fr}.logiciel{grid-template-columns:1.5fr 1fr;align-items:center}.profil{grid-template-columns:1fr 1fr}}
